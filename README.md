@@ -31,7 +31,7 @@ Focused on memory safety and preventing cascading failures in long-running inter
 Comprehensive C++ progression: OOP fundamentals, memory management, operator overloading, inheritance, polymorphism, abstract classes, and templates.
 
 ### 🌐 [Webserver](https://github.com/VivienSoulas/Webserver)
-High-performance C webserver engineered for speed, clarity, and scalable real-world deployments.
+High-performance C++ webserver engineered for speed and scalable real-world deployments.
 
 
 ### Technologies:

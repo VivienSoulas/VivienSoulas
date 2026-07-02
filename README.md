@@ -18,10 +18,6 @@
 
 ## 💾 Projects
 
-### 🎨 [Whiteboard App](https://github.com/VivienSoulas/Whiteboard)
-A personal project: a browser-based whiteboard app focused on interactive visual creation and editing.  
-I designed and built it using Claude Code to accelerate interface iteration and feature development, while driving the architecture, implementation choices, and overall product direction myself.
-
 ### 🌐 [Webserver](https://github.com/VivienSoulas/Webserver)
 Custom HTTP server in C++ developed as a group project at 42.  
 Built from the ground up to handle core webserver responsibilities, and later became the technical foundation and inspiration behind my whiteboard app.

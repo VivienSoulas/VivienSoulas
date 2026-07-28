@@ -10,24 +10,24 @@
 
 **Core:** C • C++
 
-**Exploring:** Cybersecurity • Web Technologies
+**Exploring:** Cybersecurity • Embedded Systems • Web Technologies
 
-**Interests:** Software Engineering • Full-Stack Development • Cybersecurity • Embedded Systems
+**Interests:** Software Engineering • Cybersecurity • Embedded Systems • Systems Programming
 
 ---
 
 ## 💾 Projects
 
 ### 🌐 [Webserver](https://github.com/VivienSoulas/Webserver)
-Custom HTTP server in C++ developed as a group project at 42.  
-Built from the ground up to handle core webserver responsibilities, and later became the technical foundation and inspiration behind my whiteboard app.
+Custom HTTP server in C++ developed as a team project at 42.  
+Built to handle HTTP requests, responses, and core server behavior while strengthening my understanding of networking and low-level system design.
 
 ### 🎮 [cub3D](https://github.com/VivienSoulas/cube3D)
-3D graphics renderer built as a group project using ray casting and DDA.  
+3D graphics renderer built as a team project using ray casting and DDA.  
 Focused on translating geometric math into real-time rendering with minimap, mouse controls, and texture mapping.
 
 ### 💚 [minishell](https://github.com/VivienSoulas/minishell)
-Shell implementation developed as a group project with pipelines, redirections, variable expansion, and heredocs.  
+Shell implementation developed as a team project with pipelines, redirections, variable expansion, and heredocs.  
 Focused on robustness, memory safety, and preventing cascading failures in long-running interactive sessions.
 
 ### ⚡ [C++ Modules](https://github.com/VivienSoulas/CPP)

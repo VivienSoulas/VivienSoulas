@@ -1,6 +1,6 @@
 # Hi, I'm Vivien 🌀
 
-**Software engineering student at Ecole 42 Amsterdam (Codam)** bringing precision and systematic problem-solving from my previous professional background. Building knowledge and software from the ground up.
+**Software engineering student at Ecole 42 Amsterdam (Codam)** bringing precision and systematic problem-solving from my previous professional background. Building knowledge and software from the ground up, with a growing focus on cybersecurity and secure software development.
 
 > **What I bring:** Careful problem-solving, curiosity for how systems work at their core, and the drive to build reliable software with real-world purpose.
 
@@ -8,15 +8,31 @@
 
 ## 🛠️ Skills
 
-**Core:** C • C++
+**Core:** C • C++ • TypeScript • Bash
 
-**Exploring:** Cybersecurity • Embedded Systems • Web Technologies
+**Security:** Application Security • Secrets Management • Authentication • Infrastructure Security
+
+**Exploring:** DevSecOps • Embedded Systems • Web Technologies
 
 **Interests:** Software Engineering • Cybersecurity • Embedded Systems • Systems Programming
 
 ---
 
 ## 💾 Projects
+
+### 🛡️ [ft_transcendence](https://github.com/VivienSoulas/ft_transcendence)
+
+Real-time multiplayer web application developed as a team for the final project of the 42 Core Curriculum.
+
+Took primary responsibility for application security, backend authentication and secure infrastructure, with a focus on defense in depth and least-privilege access.
+
+- **Application security:** NGINX, ModSecurity WAF and OWASP Core Rule Set.
+- **Secrets management:** HashiCorp Vault integration and service-specific access policies.
+- **Authentication:** User registration, login, TOTP-based 2FA, password recovery and secure session management.
+- **Database security:** PostgreSQL, role-based access and parameterized queries.
+- **Infrastructure:** Automated bootstrap, credential provisioning, TLS and Docker network isolation.
+
+*Technologies: TypeScript, Fastify, PostgreSQL, Bash, Docker, HashiCorp Vault, NGINX, ModSecurity.*
 
 ### 🌐 [Webserver](https://github.com/VivienSoulas/Webserver)
 Custom HTTP server in C++ developed as a team project at 42.  
